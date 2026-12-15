@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T16:31:40.765Z",
+  "updatedAt": "2026-12-15T16:33:38.220Z",
   "lockEnabled": true,
   "tempBatches": [
     {
@@ -10,6 +10,16 @@
     }
   ],
   "users": [
+    {
+      "id": "RWA-8015-UP",
+      "name": "Vijay kumar",
+      "expiry": "2026-12-17",
+      "allBatches": false,
+      "batches": [
+        "2021"
+      ],
+      "addedAt": "2026-12-15T16:33:34.984Z"
+    },
     {
       "id": "RWA-3945-K6",
       "name": "Prdeep",
