@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T17:06:51.470Z",
+  "updatedAt": "2026-12-15T17:08:05.365Z",
   "lockEnabled": true,
   "tempBatches": [
     {
@@ -10,6 +10,16 @@
     }
   ],
   "users": [
+    {
+      "id": "RWA-6921-LK",
+      "name": "Sc",
+      "expiry": "2026-12-17",
+      "allBatches": false,
+      "batches": [
+        "2021"
+      ],
+      "addedAt": "2026-12-15T17:08:03.257Z"
+    },
     {
       "id": "RWA-3108-YU",
       "name": "Rishi",
