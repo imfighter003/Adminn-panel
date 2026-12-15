@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T16:31:26.686Z",
+  "updatedAt": "2026-12-15T16:31:36.276Z",
   "lockEnabled": true,
   "tempBatches": [
     {
@@ -10,6 +10,16 @@
     }
   ],
   "users": [
+    {
+      "id": "RWA-3945-K6",
+      "name": "Prdeep",
+      "expiry": "2026-12-18",
+      "allBatches": false,
+      "batches": [
+        "2021"
+      ],
+      "addedAt": "2026-12-15T16:31:31.086Z"
+    },
     {
       "id": "RWA-8968-X3",
       "name": "बेरोजगार",
