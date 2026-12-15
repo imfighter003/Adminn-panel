@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T16:06:09.926Z",
+  "updatedAt": "2026-12-15T16:09:20.344Z",
   "lockEnabled": true,
   "tempBatches": [
     {
@@ -10,6 +10,16 @@
     }
   ],
   "users": [
+    {
+      "id": "RWA-6921-LK",
+      "name": "Sc",
+      "expiry": "2026-12-18",
+      "allBatches": false,
+      "batches": [
+        "2021"
+      ],
+      "addedAt": "2026-12-15T16:09:17.591Z"
+    },
     {
       "id": "RWA-2608-V4",
       "name": "Prdeep",
