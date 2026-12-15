@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T16:15:22.222Z",
+  "updatedAt": "2026-12-15T16:15:54.530Z",
   "lockEnabled": true,
   "tempBatches": [
     {
@@ -12,13 +12,13 @@
   "users": [
     {
       "id": "RWA-7882-Y6",
-      "name": "Rajesh sharma",
+      "name": "Rajesh",
       "expiry": "",
       "allBatches": false,
       "batches": [
         "2021"
       ],
-      "addedAt": "2026-12-15T16:15:15.423Z"
+      "addedAt": "2026-12-15T16:15:51.266Z"
     },
     {
       "id": "RWA-4822-XZ",
