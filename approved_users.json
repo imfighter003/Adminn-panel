@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T16:51:41.142Z",
+  "updatedAt": "2026-12-15T16:55:56.155Z",
   "lockEnabled": true,
   "tempBatches": [
     {
@@ -10,6 +10,16 @@
     }
   ],
   "users": [
+    {
+      "id": "RWA-6042-8H",
+      "name": "Manjeet",
+      "expiry": "2026-12-17",
+      "allBatches": false,
+      "batches": [
+        "2021"
+      ],
+      "addedAt": "2026-12-15T16:55:48.430Z"
+    },
     {
       "id": "RWA-7498-PW",
       "name": "Saorab",
