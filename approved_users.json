@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T16:13:59.334Z",
+  "updatedAt": "2026-12-15T16:15:22.222Z",
   "lockEnabled": true,
   "tempBatches": [
     {
@@ -11,6 +11,16 @@
   ],
   "users": [
     {
+      "id": "RWA-7882-Y6",
+      "name": "Rajesh sharma",
+      "expiry": "",
+      "allBatches": false,
+      "batches": [
+        "2021"
+      ],
+      "addedAt": "2026-12-15T16:15:15.423Z"
+    },
+    {
       "id": "RWA-4822-XZ",
       "name": "Vinit",
       "expiry": "2026-12-17",
@@ -18,7 +28,7 @@
       "batches": [
         "2021"
       ],
-      "addedAt": "2026-12-15T16:13:44.609Z"
+      "addedAt": "2026-12-15T16:13:02.843Z"
     },
     {
       "id": "RWA-2608-V4",
@@ -49,17 +59,6 @@
         "2021"
       ],
       "addedAt": "2026-12-15T12:41:45.329Z"
-    },
-    {
-      "id": "RWA-2377-Y8",
-      "name": "Rohit",
-      "expiry": "2026-12-26",
-      "allBatches": false,
-      "batches": [
-        "717",
-        "2021"
-      ],
-      "addedAt": "2026-12-15T10:22:15.419Z"
     },
     {
       "id": "RWA-7014-8M",
