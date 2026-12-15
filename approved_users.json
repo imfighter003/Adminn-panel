@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T16:09:20.344Z",
+  "updatedAt": "2026-12-15T16:10:56.623Z",
   "lockEnabled": true,
   "tempBatches": [
     {
@@ -11,14 +11,14 @@
   ],
   "users": [
     {
-      "id": "RWA-6921-LK",
-      "name": "Sc",
+      "id": "RWA-4822-XZ",
+      "name": "Vinit",
       "expiry": "2026-12-18",
       "allBatches": false,
       "batches": [
         "2021"
       ],
-      "addedAt": "2026-12-15T16:09:17.591Z"
+      "addedAt": "2026-12-15T16:10:53.389Z"
     },
     {
       "id": "RWA-2608-V4",
