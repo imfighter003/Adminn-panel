@@ -1,17 +1,15 @@
 {
-  "updatedAt": "2026-12-15T03:33:36.802Z",
+  "updatedAt": "2026-12-15T04:02:02.967Z",
   "lockEnabled": true,
-  "users": [
+  "tempBatches": [
     {
-      "id": "RWA-2377-Y8",
-      "name": "Rohit",
-      "expiry": "2026-12-16",
-      "allBatches": false,
-      "batches": [
-        "2021"
-      ],
-      "addedAt": "2026-12-14T19:26:39.204Z"
-    },
+      "id": "2021",
+      "title": "RRB Group D 2026-2027 विजेता बैच",
+      "expiresAt": "2026-12-16T04:01:41.998Z",
+      "addedAt": "2026-12-15T04:01:41.998Z"
+    }
+  ],
+  "users": [
     {
       "id": "RWA-7014-8M",
       "name": "Sahil",
