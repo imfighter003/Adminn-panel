@@ -1,8 +1,18 @@
 {
-  "updatedAt": "2026-12-17T04:57:59.211Z",
+  "updatedAt": "2026-12-17T04:58:44.845Z",
   "lockEnabled": true,
   "tempBatches": [],
   "users": [
+    {
+      "id": "RWA-3865-YA",
+      "name": "Prdeep sharma",
+      "expiry": "2026-12-18",
+      "allBatches": false,
+      "batches": [
+        "2021"
+      ],
+      "addedAt": "2026-12-17T04:58:41.327Z"
+    },
     {
       "id": "RWA-1239-MK",
       "name": "Kundan",
