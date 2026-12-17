@@ -1,8 +1,18 @@
 {
-  "updatedAt": "2026-12-17T07:00:25.227Z",
+  "updatedAt": "2026-12-17T07:00:55.897Z",
   "lockEnabled": true,
   "tempBatches": [],
   "users": [
+    {
+      "id": "RWA-7670-MY",
+      "name": "Doreman",
+      "expiry": "2026-12-18",
+      "allBatches": false,
+      "batches": [
+        "2021"
+      ],
+      "addedAt": "2026-12-17T07:00:53.876Z"
+    },
     {
       "id": "RWA-1827-5B",
       "name": "Satyam",
