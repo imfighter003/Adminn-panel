@@ -1,8 +1,18 @@
 {
-  "updatedAt": "2026-12-17T13:51:25.573Z",
+  "updatedAt": "2026-12-17T13:52:02.023Z",
   "lockEnabled": true,
   "tempBatches": [],
   "users": [
+    {
+      "id": "RWA-3507-X2",
+      "name": "Vikrant",
+      "expiry": "2026-12-19",
+      "allBatches": false,
+      "batches": [
+        "2021"
+      ],
+      "addedAt": "2026-12-17T13:51:56.659Z"
+    },
     {
       "id": "RWA-5391-H2",
       "name": "Risk",
