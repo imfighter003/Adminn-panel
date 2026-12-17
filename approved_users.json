@@ -1,8 +1,18 @@
 {
-  "updatedAt": "2026-12-17T13:54:45.157Z",
+  "updatedAt": "2026-12-17T13:55:18.302Z",
   "lockEnabled": true,
   "tempBatches": [],
   "users": [
+    {
+      "id": "RWA-6881-77",
+      "name": "Manish yadav",
+      "expiry": "2026-12-19",
+      "allBatches": false,
+      "batches": [
+        "2021"
+      ],
+      "addedAt": "2026-12-17T13:55:15.352Z"
+    },
     {
       "id": "RWA-9155-JH",
       "name": "Shiv",
