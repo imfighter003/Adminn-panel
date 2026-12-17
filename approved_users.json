@@ -1,8 +1,18 @@
 {
-  "updatedAt": "2026-12-17T04:01:15.338Z",
+  "updatedAt": "2026-12-17T04:04:37.113Z",
   "lockEnabled": true,
   "tempBatches": [],
   "users": [
+    {
+      "id": "RWA-1667-6M",
+      "name": "Yogendra",
+      "expiry": "2026-12-18",
+      "allBatches": false,
+      "batches": [
+        "2021"
+      ],
+      "addedAt": "2026-12-17T04:04:34.506Z"
+    },
     {
       "id": "RWA-2805-2B",
       "name": "Shivam",
