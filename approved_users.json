@@ -1,8 +1,18 @@
 {
-  "updatedAt": "2026-12-17T08:03:11.044Z",
+  "updatedAt": "2026-12-17T08:08:37.719Z",
   "lockEnabled": true,
   "tempBatches": [],
   "users": [
+    {
+      "id": "RWA-3275-NH",
+      "name": "Deependra",
+      "expiry": "2026-12-18",
+      "allBatches": false,
+      "batches": [
+        "2021"
+      ],
+      "addedAt": "2026-12-17T08:08:35.176Z"
+    },
     {
       "id": "RWA-2107-4A",
       "name": "Nitin",
