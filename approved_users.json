@@ -1,8 +1,18 @@
 {
-  "updatedAt": "2026-12-17T06:57:38.780Z",
+  "updatedAt": "2026-12-17T06:58:09.488Z",
   "lockEnabled": true,
   "tempBatches": [],
   "users": [
+    {
+      "id": "RWA-2298-6W",
+      "name": "Ram jaat",
+      "expiry": "2026-12-18",
+      "allBatches": false,
+      "batches": [
+        "2021"
+      ],
+      "addedAt": "2026-12-17T06:58:06.780Z"
+    },
     {
       "id": "RWA-3319-YB",
       "name": "Saorab",
