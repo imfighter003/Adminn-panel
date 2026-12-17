@@ -1,8 +1,18 @@
 {
-  "updatedAt": "2026-12-17T15:37:25.782Z",
+  "updatedAt": "2026-12-17T15:38:13.321Z",
   "lockEnabled": true,
   "tempBatches": [],
   "users": [
+    {
+      "id": "RWA-2541-FT",
+      "name": "Shubham",
+      "expiry": "2026-12-19",
+      "allBatches": false,
+      "batches": [
+        "2021"
+      ],
+      "addedAt": "2026-12-17T15:38:11.051Z"
+    },
     {
       "id": "RWA-3363-R2",
       "name": "Suraj",
