@@ -1,8 +1,28 @@
 {
-  "updatedAt": "2026-12-17T04:41:44.322Z",
+  "updatedAt": "2026-12-17T04:57:59.211Z",
   "lockEnabled": true,
   "tempBatches": [],
   "users": [
+    {
+      "id": "RWA-1239-MK",
+      "name": "Kundan",
+      "expiry": "2026-12-18",
+      "allBatches": false,
+      "batches": [
+        "2021"
+      ],
+      "addedAt": "2026-12-17T04:57:55.340Z"
+    },
+    {
+      "id": "RWA-4598-JZ",
+      "name": "Abhishek",
+      "expiry": "2026-12-18",
+      "allBatches": false,
+      "batches": [
+        "2021"
+      ],
+      "addedAt": "2026-12-17T04:48:08.788Z"
+    },
     {
       "id": "RWA-4871-QW",
       "name": "Surendra",
