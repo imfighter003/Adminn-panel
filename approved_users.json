@@ -1,8 +1,18 @@
 {
-  "updatedAt": "2026-12-17T15:48:57.446Z",
+  "updatedAt": "2026-12-17T15:49:34.404Z",
   "lockEnabled": true,
   "tempBatches": [],
   "users": [
+    {
+      "id": "RWA-3006-MC",
+      "name": "Vikas",
+      "expiry": "2026-12-19",
+      "allBatches": false,
+      "batches": [
+        "2021"
+      ],
+      "addedAt": "2026-12-17T15:49:31.918Z"
+    },
     {
       "id": "RWA-9873-GV",
       "name": "Bajrang",
