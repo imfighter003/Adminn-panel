@@ -1,8 +1,18 @@
 {
-  "updatedAt": "2026-12-17T03:56:27.583Z",
+  "updatedAt": "2026-12-17T03:56:55.338Z",
   "lockEnabled": true,
   "tempBatches": [],
   "users": [
+    {
+      "id": "RWA-8607-G2",
+      "name": "Sk",
+      "expiry": "2026-12-18",
+      "allBatches": false,
+      "batches": [
+        "2021"
+      ],
+      "addedAt": "2026-12-17T03:56:49.988Z"
+    },
     {
       "id": "RWA-3364-E8",
       "name": "Train",
