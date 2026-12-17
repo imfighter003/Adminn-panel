@@ -1,8 +1,18 @@
 {
-  "updatedAt": "2026-12-17T07:57:42.045Z",
+  "updatedAt": "2026-12-17T08:03:11.044Z",
   "lockEnabled": true,
   "tempBatches": [],
   "users": [
+    {
+      "id": "RWA-2107-4A",
+      "name": "Nitin",
+      "expiry": "2026-12-18",
+      "allBatches": false,
+      "batches": [
+        "2021"
+      ],
+      "addedAt": "2026-12-17T08:03:08.739Z"
+    },
     {
       "id": "RWA-3156-YW",
       "name": "Railway",
