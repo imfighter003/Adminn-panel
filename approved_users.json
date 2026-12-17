@@ -1,8 +1,18 @@
 {
-  "updatedAt": "2026-12-17T07:35:09.253Z",
+  "updatedAt": "2026-12-17T07:57:01.088Z",
   "lockEnabled": true,
   "tempBatches": [],
   "users": [
+    {
+      "id": "RWA-4418-Q3",
+      "name": "P shukla",
+      "expiry": "2026-12-18",
+      "allBatches": false,
+      "batches": [
+        "2021"
+      ],
+      "addedAt": "2026-12-17T07:56:56.787Z"
+    },
     {
       "id": "RWA-3831-3N",
       "name": "Monti",
