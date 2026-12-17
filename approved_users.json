@@ -1,8 +1,18 @@
 {
-  "updatedAt": "2026-12-17T13:55:58.127Z",
+  "updatedAt": "2026-12-17T13:56:29.489Z",
   "lockEnabled": true,
   "tempBatches": [],
   "users": [
+    {
+      "id": "RWA-2231-G7",
+      "name": "Sourya",
+      "expiry": "2026-12-19",
+      "allBatches": false,
+      "batches": [
+        "2021"
+      ],
+      "addedAt": "2026-12-17T13:56:26.933Z"
+    },
     {
       "id": "RWA-4780-WG",
       "name": "Shorabh",
