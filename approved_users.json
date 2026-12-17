@@ -1,8 +1,18 @@
 {
-  "updatedAt": "2026-12-17T12:15:14.997Z",
+  "updatedAt": "2026-12-17T12:15:41.236Z",
   "lockEnabled": true,
   "tempBatches": [],
   "users": [
+    {
+      "id": "RWA-2777-JZ",
+      "name": "Vinit hindu",
+      "expiry": "2026-12-18",
+      "allBatches": false,
+      "batches": [
+        "2021"
+      ],
+      "addedAt": "2026-12-17T12:15:38.324Z"
+    },
     {
       "id": "RWA-5257-5F",
       "name": "Ramesh",
