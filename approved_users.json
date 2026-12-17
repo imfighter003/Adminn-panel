@@ -1,8 +1,18 @@
 {
-  "updatedAt": "2026-12-17T04:40:14.357Z",
+  "updatedAt": "2026-12-17T04:40:59.845Z",
   "lockEnabled": true,
   "tempBatches": [],
   "users": [
+    {
+      "id": "RWA-2822-3S",
+      "name": "Ramasish",
+      "expiry": "2026-12-18",
+      "allBatches": false,
+      "batches": [
+        "2021"
+      ],
+      "addedAt": "2026-12-17T04:40:57.671Z"
+    },
     {
       "id": "RWA-5824-ME",
       "name": "Aman Sharma",
