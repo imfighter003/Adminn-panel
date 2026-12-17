@@ -1,8 +1,18 @@
 {
-  "updatedAt": "2026-12-17T11:18:47.244Z",
+  "updatedAt": "2026-12-17T11:29:13.779Z",
   "lockEnabled": true,
   "tempBatches": [],
   "users": [
+    {
+      "id": "RWA-1204-GB",
+      "name": "Vijay",
+      "expiry": "2026-12-18",
+      "allBatches": false,
+      "batches": [
+        "2021"
+      ],
+      "addedAt": "2026-12-17T11:29:09.727Z"
+    },
     {
       "id": "RWA-3309-KA",
       "name": "Dream ssc",
