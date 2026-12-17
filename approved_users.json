@@ -1,8 +1,18 @@
 {
-  "updatedAt": "2026-12-17T05:15:02.025Z",
+  "updatedAt": "2026-12-17T05:21:06.150Z",
   "lockEnabled": true,
   "tempBatches": [],
   "users": [
+    {
+      "id": "RWA-9899-6P",
+      "name": "Rohit",
+      "expiry": "2026-12-18",
+      "allBatches": false,
+      "batches": [
+        "2021"
+      ],
+      "addedAt": "2026-12-17T05:21:02.472Z"
+    },
     {
       "id": "RWA-4464-QM",
       "name": "Ambitus",
