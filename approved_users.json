@@ -1,8 +1,18 @@
 {
-  "updatedAt": "2026-12-17T03:56:06.750Z",
+  "updatedAt": "2026-12-17T03:56:27.583Z",
   "lockEnabled": true,
   "tempBatches": [],
   "users": [
+    {
+      "id": "RWA-3364-E8",
+      "name": "Train",
+      "expiry": "2026-12-18",
+      "allBatches": false,
+      "batches": [
+        "2021"
+      ],
+      "addedAt": "2026-12-17T03:56:24.764Z"
+    },
     {
       "id": "RWA-5146-48",
       "name": "Ponam chand",
