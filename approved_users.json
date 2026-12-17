@@ -1,8 +1,18 @@
 {
-  "updatedAt": "2026-12-17T08:46:42.499Z",
+  "updatedAt": "2026-12-17T08:47:35.286Z",
   "lockEnabled": true,
   "tempBatches": [],
   "users": [
+    {
+      "id": "RWA-1043-H7",
+      "name": "Pawan",
+      "expiry": "2026-12-18",
+      "allBatches": false,
+      "batches": [
+        "2021"
+      ],
+      "addedAt": "2026-12-17T08:47:33.201Z"
+    },
     {
       "id": "RWA-7227-YF",
       "name": "Shubham",
