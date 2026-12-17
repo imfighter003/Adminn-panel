@@ -1,8 +1,18 @@
 {
-  "updatedAt": "2026-12-17T11:29:13.779Z",
+  "updatedAt": "2026-12-17T11:39:17.023Z",
   "lockEnabled": true,
   "tempBatches": [],
   "users": [
+    {
+      "id": "RWA-3665-AA",
+      "name": "Ankit",
+      "expiry": "2026-12-18",
+      "allBatches": false,
+      "batches": [
+        "2021"
+      ],
+      "addedAt": "2026-12-17T11:39:14.468Z"
+    },
     {
       "id": "RWA-1204-GB",
       "name": "Vijay",
