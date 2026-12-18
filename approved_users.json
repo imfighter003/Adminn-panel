@@ -1,8 +1,18 @@
 {
-  "updatedAt": "2026-12-18T04:48:46.710Z",
+  "updatedAt": "2026-12-18T05:13:02.104Z",
   "lockEnabled": true,
   "tempBatches": [],
   "users": [
+    {
+      "id": "RWA-2450-36",
+      "name": "Ashish varma",
+      "expiry": "2026-12-20",
+      "allBatches": false,
+      "batches": [
+        "2021"
+      ],
+      "addedAt": "2026-12-18T05:12:59.824Z"
+    },
     {
       "id": "RWA-4895-HX",
       "name": "Gaurav",
