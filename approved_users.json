@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T07:40:27.470Z",
+  "updatedAt": "2026-12-18T07:41:00.121Z",
   "lockEnabled": true,
   "tempBatches": [
     {
@@ -124,6 +124,16 @@
     }
   ],
   "users": [
+    {
+      "id": "RWA-9376-LN",
+      "name": "Ashish varma 2",
+      "expiry": "2026-12-20",
+      "allBatches": false,
+      "batches": [
+        "2021"
+      ],
+      "addedAt": "2026-12-18T07:40:57.597Z"
+    },
     {
       "id": "RWA-2638-Q8",
       "name": "Satyam shrama",
