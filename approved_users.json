@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T07:47:50.948Z",
+  "updatedAt": "2026-12-18T07:56:23.991Z",
   "lockEnabled": false,
   "tempBatches": [
     {
@@ -994,16 +994,6 @@
         "2021"
       ],
       "addedAt": "2026-12-17T03:53:13.581Z"
-    },
-    {
-      "id": "RWA-2377-Y8",
-      "name": "Rohit",
-      "expiry": "2026-12-18",
-      "allBatches": false,
-      "batches": [
-        "2021"
-      ],
-      "addedAt": "2026-12-17T03:44:06.857Z"
     },
     {
       "id": "RWA-3015-FF",
