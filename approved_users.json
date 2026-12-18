@@ -1,8 +1,18 @@
 {
-  "updatedAt": "2026-12-18T04:35:19.064Z",
+  "updatedAt": "2026-12-18T04:48:46.710Z",
   "lockEnabled": true,
   "tempBatches": [],
   "users": [
+    {
+      "id": "RWA-4895-HX",
+      "name": "Gaurav",
+      "expiry": "2026-12-19",
+      "allBatches": false,
+      "batches": [
+        "2021"
+      ],
+      "addedAt": "2026-12-18T04:48:44.835Z"
+    },
     {
       "id": "RWA-4106-RX",
       "name": "Bsf",
