@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T07:39:02.843Z",
+  "updatedAt": "2026-12-18T07:39:51.744Z",
   "lockEnabled": true,
   "tempBatches": [
     {
@@ -124,6 +124,16 @@
     }
   ],
   "users": [
+    {
+      "id": "RWA-6352-2A",
+      "name": "Vishal rana",
+      "expiry": "2026-12-20",
+      "allBatches": false,
+      "batches": [
+        "2021"
+      ],
+      "addedAt": "2026-12-18T07:39:49.264Z"
+    },
     {
       "id": "RWA-3187-9P",
       "name": "Amar singh",
