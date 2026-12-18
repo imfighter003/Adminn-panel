@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T07:04:35.821Z",
+  "updatedAt": "2026-12-18T07:36:56.464Z",
   "lockEnabled": true,
   "tempBatches": [
     {
@@ -124,6 +124,16 @@
     }
   ],
   "users": [
+    {
+      "id": "RWA-7715-3N",
+      "name": "No name",
+      "expiry": "2026-12-20",
+      "allBatches": false,
+      "batches": [
+        "2021"
+      ],
+      "addedAt": "2026-12-18T07:36:53.569Z"
+    },
     {
       "id": "RWA-1724-F5",
       "name": "Priyanshu",
