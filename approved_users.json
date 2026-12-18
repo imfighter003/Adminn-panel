@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T07:36:56.464Z",
+  "updatedAt": "2026-12-18T07:38:21.563Z",
   "lockEnabled": true,
   "tempBatches": [
     {
@@ -124,6 +124,16 @@
     }
   ],
   "users": [
+    {
+      "id": "RWA-3203-CA",
+      "name": "Train 2",
+      "expiry": "2026-12-20",
+      "allBatches": false,
+      "batches": [
+        "2021"
+      ],
+      "addedAt": "2026-12-18T07:38:19.053Z"
+    },
     {
       "id": "RWA-7715-3N",
       "name": "No name",
