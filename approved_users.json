@@ -1,7 +1,32 @@
 {
-  "updatedAt": "2026-12-18T06:59:26.402Z",
-  "lockEnabled": false,
-  "tempBatches": [],
+  "updatedAt": "2026-12-18T07:00:23.312Z",
+  "lockEnabled": true,
+  "tempBatches": [
+    {
+      "id": "742",
+      "title": "RAIL FOUNDATION BATCH 2026 **",
+      "expiresAt": "2026-12-21T07:00:17.672Z",
+      "addedAt": "2026-12-18T07:00:17.672Z"
+    },
+    {
+      "id": "460",
+      "title": "RRB Group D 2026 ( विजय रथ बैच )",
+      "expiresAt": "2026-12-21T07:00:17.672Z",
+      "addedAt": "2026-12-18T07:00:17.672Z"
+    },
+    {
+      "id": "739",
+      "title": "RRB NTPC 2026 ( NTPC बैच )",
+      "expiresAt": "2026-12-21T07:00:17.672Z",
+      "addedAt": "2026-12-18T07:00:17.672Z"
+    },
+    {
+      "id": "1837",
+      "title": "RAILWAY STATION MASTER ( SELECTION BATCH )",
+      "expiresAt": "2026-12-21T07:00:17.672Z",
+      "addedAt": "2026-12-18T07:00:17.672Z"
+    }
+  ],
   "users": [
     {
       "id": "RWA-1724-F5",
