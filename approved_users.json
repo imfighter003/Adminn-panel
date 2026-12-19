@@ -1,8 +1,18 @@
 {
-  "updatedAt": "2026-12-19T11:39:32.432Z",
+  "updatedAt": "2026-12-19T11:40:06.033Z",
   "lockEnabled": true,
   "tempBatches": [],
   "users": [
+    {
+      "id": "RWA-2377-Y8",
+      "name": "Admin (𝐑𝐄𝐕𝐄𝐍𝐆𝐄𝐑ᯓᡣ𐭩)",
+      "expiry": "2026-12-20",
+      "allBatches": false,
+      "batches": [
+        "2021"
+      ],
+      "addedAt": "2026-12-19T11:40:03.861Z"
+    },
     {
       "id": "RWA-2638-Q8",
       "name": "Satyam shrama",
