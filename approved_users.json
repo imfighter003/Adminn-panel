@@ -1,8 +1,18 @@
 {
-  "updatedAt": "2026-12-20T07:33:05.368Z",
+  "updatedAt": "2026-12-20T08:16:19.896Z",
   "lockEnabled": true,
   "tempBatches": [],
   "users": [
+    {
+      "id": "RWA-7150-XN",
+      "name": "Govind morya",
+      "expiry": "2027-12-31",
+      "allBatches": false,
+      "batches": [
+        "2021"
+      ],
+      "addedAt": "2026-12-20T08:16:15.979Z"
+    },
     {
       "id": "RWA-5372-9K",
       "name": "Rohit",
