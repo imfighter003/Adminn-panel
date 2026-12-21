@@ -1,8 +1,18 @@
 {
-  "updatedAt": "2026-12-21T12:42:24.745Z",
+  "updatedAt": "2026-12-21T13:43:29.027Z",
   "lockEnabled": true,
   "tempBatches": [],
   "users": [
+    {
+      "id": "RWA-8452-BX",
+      "name": "Kumar",
+      "expiry": "2027-12-31",
+      "allBatches": false,
+      "batches": [
+        "1971"
+      ],
+      "addedAt": "2026-12-21T13:43:24.994Z"
+    },
     {
       "id": "RWA-7839-HK",
       "name": "Aman kumar",
