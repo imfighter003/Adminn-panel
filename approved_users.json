@@ -1,8 +1,18 @@
 {
-  "updatedAt": "2026-12-21T04:12:59.126Z",
+  "updatedAt": "2026-12-21T12:42:24.745Z",
   "lockEnabled": true,
   "tempBatches": [],
   "users": [
+    {
+      "id": "RWA-7839-HK",
+      "name": "Aman kumar",
+      "expiry": "2027-12-31",
+      "allBatches": false,
+      "batches": [
+        "1837"
+      ],
+      "addedAt": "2026-12-21T12:42:21.688Z"
+    },
     {
       "id": "RWA-8869-KV",
       "name": "Suneel meena",
