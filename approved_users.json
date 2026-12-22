@@ -1,8 +1,18 @@
 {
-  "updatedAt": "2026-12-22T03:28:18.612Z",
+  "updatedAt": "2026-12-22T03:34:33.490Z",
   "lockEnabled": true,
   "tempBatches": [],
   "users": [
+    {
+      "id": "RWA-5469-2R",
+      "name": "Vivek prajapati",
+      "expiry": "2027-12-31",
+      "allBatches": false,
+      "batches": [
+        "2021"
+      ],
+      "addedAt": "2026-12-22T03:34:26.906Z"
+    },
     {
       "id": "RWA-7839-HK",
       "name": "Aman kumar",
