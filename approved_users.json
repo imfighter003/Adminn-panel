@@ -1,18 +1,21 @@
 {
-  "updatedAt": "2026-12-21T14:14:14.897Z",
+  "updatedAt": "2026-12-22T03:17:07.349Z",
   "lockEnabled": true,
-  "tempBatches": [],
-  "users": [
+  "tempBatches": [
     {
-      "id": "RWA-8452-BX",
-      "name": "Kumar",
-      "expiry": "2027-12-31",
-      "allBatches": false,
-      "batches": [
-        "1971"
-      ],
-      "addedAt": "2026-12-21T13:43:24.994Z"
+      "id": "647",
+      "title": "UPSI भर्ती - थानेदार बैच **",
+      "expiresAt": "2026-12-25T03:16:56.359Z",
+      "addedAt": "2026-12-22T03:16:56.359Z"
     },
+    {
+      "id": "2015",
+      "title": "UPSI 2026-27 – थानेदार बैच 2.0",
+      "expiresAt": "2026-12-25T03:16:56.359Z",
+      "addedAt": "2026-12-22T03:16:56.359Z"
+    }
+  ],
+  "users": [
     {
       "id": "RWA-7839-HK",
       "name": "Aman kumar",
