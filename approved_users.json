@@ -1,8 +1,18 @@
 {
-  "updatedAt": "2026-12-22T03:34:33.490Z",
+  "updatedAt": "2026-12-22T03:35:49.480Z",
   "lockEnabled": true,
   "tempBatches": [],
   "users": [
+    {
+      "id": "RWA-1648-NT",
+      "name": "Rohit",
+      "expiry": "2026-12-24",
+      "allBatches": false,
+      "batches": [
+        "2021"
+      ],
+      "addedAt": "2026-12-22T03:35:47.445Z"
+    },
     {
       "id": "RWA-5469-2R",
       "name": "Vivek prajapati",
