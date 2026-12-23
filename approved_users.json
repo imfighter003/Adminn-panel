@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T10:15:34.437Z",
+  "updatedAt": "2026-12-23T10:30:11.160Z",
   "lockEnabled": true,
   "tempBatches": [],
   "users": [
@@ -220,8 +220,8 @@
     },
     {
       "id": "RWA-3006-MC",
-      "name": "Vijay",
-      "expiry": "2026-12-19",
+      "name": "Vikas",
+      "expiry": "2027-12-31",
       "allBatches": false,
       "batches": [
         "2021"
