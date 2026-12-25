@@ -1,18 +1,8 @@
 {
-  "updatedAt": "2026-12-25T05:22:21.164Z",
+  "updatedAt": "2026-12-25T10:46:13.481Z",
   "lockEnabled": true,
   "tempBatches": [],
   "users": [
-    {
-      "id": "RWA-2105-3X",
-      "name": "Vikas",
-      "expiry": "2026-12-26",
-      "allBatches": false,
-      "batches": [
-        "718"
-      ],
-      "addedAt": "2026-12-25T03:31:09.869Z"
-    },
     {
       "id": "RWA-3615-TU",
       "name": "Rahul",
