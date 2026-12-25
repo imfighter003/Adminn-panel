@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T10:46:13.481Z",
+  "updatedAt": "2026-12-25T12:11:05.712Z",
   "lockEnabled": true,
   "tempBatches": [],
   "users": [
@@ -52,17 +52,6 @@
         "2021"
       ],
       "addedAt": "2026-12-21T04:12:56.500Z"
-    },
-    {
-      "id": "RWA-2705-UH",
-      "name": "Ankit P",
-      "expiry": "2026-12-25",
-      "allBatches": false,
-      "batches": [
-        "713",
-        "2021"
-      ],
-      "addedAt": "2026-12-21T03:59:00.871Z"
     },
     {
       "id": "RWA-6368-9U",
