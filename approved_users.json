@@ -1,8 +1,19 @@
 {
-  "updatedAt": "2026-12-25T12:11:05.712Z",
+  "updatedAt": "2026-12-25T12:12:29.900Z",
   "lockEnabled": true,
   "tempBatches": [],
   "users": [
+    {
+      "id": "RWA-6128-PW",
+      "name": "Ankit pirotiya",
+      "expiry": "2027-12-31",
+      "allBatches": false,
+      "batches": [
+        "713",
+        "2021"
+      ],
+      "addedAt": "2026-12-25T12:12:27.214Z"
+    },
     {
       "id": "RWA-3615-TU",
       "name": "Rahul",
